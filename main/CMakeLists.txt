@@ -1,2 +1,15 @@
-idf_component_register(SRCS "esp-cam-teste.c"
-                    INCLUDE_DIRS ".")
+idf_component_register(
+    SRCS
+        "main.c"
+        "wifi/wifi_sta.c"
+        "camera/camera_ctrl.c"
+        "image/pixel_format.c"
+        "server/stream_server.c"
+        "server/viewer_page.c"
+    INCLUDE_DIRS
+        "."
+        "wifi"
+        "camera"
+        "image"
+        "server"
+)
